@@ -7,7 +7,7 @@ keywords = ["cli", "filesystem", "shell", "tool", "utility"]
 license = "MIT"
 name = "zoxide"
 readme = "README.md"
-repository = "https://github.com/ajeetdsouza/zoxide"
+repository = "https://github.com/cta0930/zoxide"
 rust-version = "1.95.0"
 version = "0.11.0"
 
